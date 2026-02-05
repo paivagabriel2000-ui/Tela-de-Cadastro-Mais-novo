@@ -1,0 +1,339 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url("https://plus.unsplash.com/premium_photo-1661811677567-6f14477aa1fa?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZmF6ZW5kYXxlbnwwfHwwfHx8MA%3D%3D");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* CONTAINER CADASTRO */
+.cadastro-page {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 450px;
+    animation: slideIn 0.4s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CAIXA DE CADASTRO */
+.cadastro-box {
+    display: flex;
+    flex-direction: column;
+}
+
+/* LOGO */
+.cadastro-box img {
+    width: 50%;
+    margin: 0 auto 20px auto;
+    display: block;
+}
+
+/* TÍTULO E SUBTÍTULO */
+.cadastro-box h2 {
+    text-align: center;
+    color: #7a3002;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* LABELS */
+.cadastro-box label {
+    margin-bottom: 6px;
+    color: #7a3002;
+    font-weight: 600;
+    font-size: 14px;
+    display: block;
+}
+
+/* INPUTS */
+.cadastro-box input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cadastro-box input:focus {
+    outline: none;
+    border-color: #7a3002;
+    box-shadow: 0 0 0 3px rgba(122, 48, 2, 0.12);
+    transform: translateY(-1px);
+}
+
+.cadastro-box input::placeholder {
+    color: #999;
+}
+
+/* BOTÃO PRINCIPAL */
+.cadastro-box button[type="submit"] {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #7a3002 0%, #9a4002 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 12px rgba(122, 48, 2, 0.3);
+}
+
+.cadastro-box button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(122, 48, 2, 0.45);
+}
+
+.cadastro-box button[type="submit"]:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(122, 48, 2, 0.3);
+}
+
+/* DIVISOR */
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0 15px 0;
+    color: #666;
+    font-size: 13px;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+}
+
+.divider span {
+    padding: 0 12px;
+}
+
+/* CONTAINER BOTÕES SOCIAIS */
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* BOTÕES SOCIAIS */
+.social-btn {
+    width: 100%;
+    height: 46px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.social-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* BOTÃO GOOGLE */
+.google {
+    background-color: #ffffff;
+    color: #444;
+    border: 2px solid #e0e0e0;
+}
+
+.google:hover {
+    background-color: #f8f8f8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    border-color: #d0d0d0;
+}
+
+/* BOTÃO FACEBOOK */
+.facebook {
+    background-color: #1877f2;
+    color: #ffffff;
+}
+
+.facebook:hover {
+    background-color: #166fe5;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(24, 119, 242, 0.45);
+}
+
+/* JÁ TEM CONTA */
+.ja-tem-conta {
+    margin-top: 20px;
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+.link-login {
+    color: #7a3002;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.link-login:hover {
+    color: #9a4002;
+    text-decoration: underline;
+}
+
+/* BOTÃO VOLTAR */
+#btn-voltar {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: rgba(139, 69, 19, 0.85);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+#btn-voltar:hover {
+    background-color: rgba(139, 69, 19, 1);
+    transform: translateX(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+}
+
+#btn-voltar:active {
+    transform: translateX(-1px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+#btn-voltar::before {
+    content: "←";
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* MENSAGENS DE ERRO/SUCESSO */
+.mensagem {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: center;
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.mensagem.erro {
+    background-color: #fee;
+    color: #c33;
+    border: 1px solid #fcc;
+}
+
+.mensagem.sucesso {
+    background-color: #efe;
+    color: #3c3;
+    border: 1px solid #cfc;
+}
+
+/* RESPONSIVO */
+@media (max-width: 480px) {
+    .cadastro-page {
+        padding: 25px 30px;
+        margin: 10px;
+    }
+
+    .cadastro-box img {
+        width: 60%;
+    }
+
+    .cadastro-box h2 {
+        font-size: 22px;
+    }
+
+    #btn-voltar {
+        padding: 8px 16px;
+        font-size: 14px;
+        top: 15px;
+        left: 15px;
+    }
+
+    .social-btn {
+        font-size: 14px;
+        height: 44px;
+    }
+}
+
+/* ANIMAÇÃO DE VALIDAÇÃO */
+.cadastro-box input.invalido {
+    border-color: #e74c3c;
+    animation: shake 0.3s ease;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.cadastro-box input.valido {
+    border-color: #2ecc71;
+}
